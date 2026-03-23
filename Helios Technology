@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Helios Technology</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(90deg, #0a1f44, #1c3d8f);
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.logo-circle {
+    width: 50px;
+    height: 50px;
+    background: radial-gradient(circle, yellow, orange);
+    border-radius: 50%;
+}
+
+.logo-text {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* NAV */
+nav {
+    background: #333;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1518770660439-4636190af475');
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.btn {
+    background: #ffc107;
+    color: black;
+    padding: 12px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SECTIONS */
+section {
+    padding: 30px;
+}
+
+h2 {
+    color: #0a1f44;
+}
+
+/* CARDS */
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 10px;
+    flex: 1 1 250px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+footer {
+    background: #0a1f44;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <div class="logo-circle"></div>
+        <div class="logo-text">Helios Technology</div>
+    </div>
+    <p>Vente et réparation de matériel informatique</p>
+</header>
+
+<nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#produits">Produits</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="accueil">
+    <h1>Votre expert en informatique</h1>
+    <p>Ordinateurs, accessoires et réparation professionnelle</p>
+    <a class="btn" href="https://wa.me/50944920673">Contact WhatsApp</a>
+</section>
+
+<section id="produits">
+    <h2>Nos Produits</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Laptops</h3>
+            <p>HP, Dell, Lenovo et autres marques disponibles.</p>
+        </div>
+
+        <div class="card">
+            <h3>SSD & RAM</h3>
+            <p>Boostez la vitesse et la performance de votre ordinateur.</p>
+        </div>
+
+        <div class="card">
+            <h3>Accessoires</h3>
+            <p>Chargeurs, claviers, souris et autres équipements.</p>
+        </div>
+    </div>
+</section>
+
+<section id="services">
+    <h2>Nos Services</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Réparation d’ordinateurs</h3>
+            <p>Diagnostic rapide et réparation efficace.</p>
+        </div>
+
+        <div class="card">
+            <h3>Installation de systèmes</h3>
+            <p>Installation de Windows et logiciels essentiels.</p>
+        </div>
+
+        <div class="card">
+            <h3>Maintenance & nettoyage</h3>
+            <p>Optimisation et nettoyage complet de votre PC.</p>
+        </div>
+
+        <div class="card">
+            <h3>Upgrade matériel</h3>
+            <p>Ajout de RAM, SSD pour améliorer les performances.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p><strong>Téléphone :</strong> +509 44 92 0673</p>
+    <p><strong>Email :</strong> heliostechnology12@gmail.com</p>
+    <p><strong>Adresse :</strong> Delmas 33, Rue Louverture</p>
+
+    <a class="btn" href="https://wa.me/50944920673">Discuter sur WhatsApp</a>
+</section>
+
+<footer>
+    <p>© 2026 Helios Technology - Tous droits réservés</p>
+</footer>
+
+</body>
+</html>
